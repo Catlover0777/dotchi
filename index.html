@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>どっちが多い？</title>
+<title>HITMETER｜どっちが多い？</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23ffd23f%22%20stroke%3D%22%2317120f%22%20stroke-width%3D%224%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2222%22%20fill%3D%22%2317120f%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2224%22%20width%3D%229%22%20height%3D%2220%22%20rx%3D%222%22%20fill%3D%22%232a43ff%22%20stroke%3D%22%23fffaf0%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2235%22%20y%3D%2214%22%20width%3D%229%22%20height%3D%2230%22%20rx%3D%222%22%20fill%3D%22%23ff4b2b%22%20stroke%3D%22%23fffaf0%22%20stroke-width%3D%222%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -24,6 +25,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .scr{display:none}.scr.on{display:block}
 /* タイトル */
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding:12px 0 22px}
+.logo{margin:0 0 6px;line-height:0}.logo svg{width:min(100%,400px);height:auto;display:block}
+.lb1,.lb2{transform-box:fill-box;transform-origin:50% 100%;animation:lbup .9s cubic-bezier(.2,1.4,.4,1) both}.lb2{animation-delay:.15s}
+@keyframes lbup{from{transform:scaleY(.15)}}
+@media (prefers-reduced-motion:reduce){.lb1,.lb2{animation:none}}
+.tag{font-size:clamp(20px,3.6vw,28px);margin:0 0 10px;color:var(--jp)}
 h1{font-size:clamp(40px,8vw,72px);line-height:1.02;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
 .lead{font-size:17px;margin:0;max-width:30em}
 .stack3{position:relative;aspect-ratio:1.25;width:100%}
@@ -169,7 +175,13 @@ h2 .snd{float:right;margin-top:-10px}
 <section class="scr on" id="s-title">
  <div class="hero">
   <div>
-   <h1 class="d">どっちが<br>多い？</h1>
+   <h1 class="logo"><svg viewBox="0 0 330 120" role="img" aria-label="HITMETER">
+    <g transform="translate(60 60)"><circle r="54" fill="#17120f"/><circle r="42" fill="none" stroke="#3a322c" stroke-width="2"/><circle r="31" fill="none" stroke="#3a322c" stroke-width="2"/><circle r="9" fill="#ffd23f"/>
+    <rect class="lb1" x="-25" y="-26" width="19" height="44" rx="4" fill="#2a43ff" stroke="#fffaf0" stroke-width="3"/>
+    <rect class="lb2" x="6" y="-54" width="19" height="72" rx="4" fill="#ff4b2b" stroke="#fffaf0" stroke-width="3"/></g>
+    <text x="128" y="60" font-size="46" fill="#17120f" style="font-family:'Dela Gothic One',sans-serif">HIT</text>
+    <text x="128" y="106" font-size="46" textLength="198" lengthAdjust="spacingAndGlyphs" fill="#17120f" style="font-family:'Dela Gothic One',sans-serif">METER</text></svg></h1>
+   <p class="tag d">どっちが多い？</p>
    <p class="lead">2つのうち、Spotifyの月間リスナーか再生数が多いのはどっち？ 直感で選んで、答えが出たらその場で聴けます。</p>
   </div>
   <div class="stack3" aria-hidden="true" id="heroart"></div>
